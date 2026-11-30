@@ -248,4 +248,117 @@ main {
     font-size: 16px;
     line-height: 1.5;
 }
+/* =================
+  impact.html
+   ================ */
+
+.hero-impact {
+    background-color: whitesmoke;
+    padding: 50px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.hero-impact-text {
+    width: 55%;
+}
+
+.hero-impact-text h2 {
+    color: midnightblue;
+    font-family: Georgia;
+    font-size: 38px;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+.hero-impact-text p {
+    font-size: 18px;
+    line-height: 1.6;
+    color: dimgray;
+}
+
+.hero-impact-img img {
+    width: 350px;
+    border: 2px solid lightgray;
+    border-radius: 8px;
+}
+
+.cards-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.impact-card {
+    background-color: white;
+    border: 1px solid gray;
+    border-top: 3px solid midnightblue;
+    padding: 20px;
+    width: 30%;
+    box-sizing: border-box;
+}
+
+.impact-card h3 {
+    color: midnightblue;
+    font-size: 20px;
+    margin-top: 0;
+}
+
+.impact-card p {
+    color: black;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.two-cards {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+    margin-top: 15px;
+}
+
+.small-card {
+    background-color: white;
+    border: 1px solid lightgray;
+    padding: 15px;
+    width: 50%;
+    box-sizing: border-box;
+}
+
+.small-card h3 {
+    color: midnightblue;
+    font-size: 16px;
+    margin-top: 0;
+}
+
+.small-card p {
+    font-size: 14px;
+    color: dimgray;
+    line-height: 1.4;
+    margin-bottom: 0;
+}
+
+.callout-box {
+    background-color: midnightblue;
+    color: white;
+    padding: 20px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.callout-box h3 {
+    color: white;
+    margin: 0 0 5px 0;
+}
+
+.callout-box p {
+    color: lightgray;
+    margin: 0;
+    font-size: 14px;
+}
+
+
 
