@@ -45,7 +45,7 @@ nav a:hover {
 }
 
 .hero-left {
-    width: 32%;
+    width: 28%;
 }
 
 .badge {
@@ -100,7 +100,7 @@ nav a:hover {
 .hero-card {
     background-color: white;
     color: black;
-    width: 23%;
+    width: 20%;
     padding: 20px;
     border: 2px solid lightgray;
 }
