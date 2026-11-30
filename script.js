@@ -1,18 +1,18 @@
 document.addEventListener("DOMContentLoaded", function () {
     const buttons = document.querySelectorAll(".btn-gold, .card-link");
     buttons.forEach(function (button) {
-        button.addEventListener("click", function (event) {
-            event.preventDefault();
+        button.addEventListener("click", function () {
             alert("Welcome to our project!");
         });
     });
+
     const cards = document.querySelectorAll(".impact-card, .principle-card, .small-card");
     if (cards.length > 0) {
-        cards.forEach(function (card) {
-      card.addEventListener("click", function () {
-   const cardTitle = card.querySelector("h3");
-    if (cardTitle) {
-alert("You clicked: " + cardTitle.textContent);
+      cards.forEach(function (card) {
+  card.addEventListener("click", function () {
+const cardTitle = card.querySelector("h3");
+     if (cardTitle) {
+ alert("You clicked: " + cardTitle.textContent);
                 }
             });
         });
