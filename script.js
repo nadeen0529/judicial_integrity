@@ -1,31 +1,16 @@
-
 document.addEventListener("DOMContentLoaded", function () {
     const cards = document.querySelectorAll(".impact-card, .principle-card, .small-card");
     cards.forEach(function (card) {
-card.addEventListener("click", function () {
-    cards.forEach(function (c) {
- c.style.border = "1px solid #ccc";
-      c.style.transform = "scale(1)";
-            });
-            card.style.border = "2px solid goldenrod";
-            card.style.transform = "scale(1.02)";
+        card.addEventListener("mouseenter", function () {
+            card.style.boxShadow = "0 8px 16px rgba(0, 0, 0, 0.15)";
+            card.style.transform = "translateY(-4px)";
             card.style.transition = "all 0.3s ease";
         });
-    });
-    const buttons = document.querySelectorAll(".btn-gold, .card-link");
-    buttons.forEach(function (button) {
-        button.addEventListener("mouseenter", function () {
-            button.style.opacity = "0.85";
-        });
-        button.addEventListener("mouseleave", function () {
-            button.style.opacity = "1";
+        card.addEventListener("mouseleave", function () {
+            card.style.boxShadow = "none";
+            card.style.transform = "translateY(0)";
         });
     });
 
 });
-
 ```
-
----
-
-### ✨ الخيار الثاني: تأثير مرور الماوس والتكبير الديناميكي (Dynamic Hover &amp;
