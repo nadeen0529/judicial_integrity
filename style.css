@@ -206,3 +206,44 @@ main {
     height: 250px;
      margin-right: 20px;
 }
+
+.principles {
+    background-color: white;
+    padding: 40px;
+}
+
+.principles h2 {
+    color: black;
+    font-size: 28px;
+    font-family: Arial;
+}
+
+.principles-intro {
+    color: black;
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.principles-container {
+    display: flex;
+    justify-content: space-between;
+}
+
+.principle-card {
+    background-color: white;
+    width: 30%;
+    padding: 20px;
+    border: 1px solid black;
+}
+
+.principle-card h3 {
+    color: black;
+    font-size: 20px;
+}
+
+.principle-card p {
+    color: black;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
