@@ -1,126 +1,199 @@
-
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Judicial Ethics</title>
+  <!-- ترميز الحروف: عشان يقرأ كل الرموز والحروف صح -->
+  <meta charset="UTF-8">
+  <!-- يخلي الصفحة تتناسب مع شاشة الموبايل (رح نحتاجه لما نعمل CSS) -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- العنوان اللي بيظهر على تبويب المتصفح -->
+  <title>Judicial Ethics — Judicial Integrity Portal</title>
+
+  <!-- لاحقاً: لما نجهز ملف الـ CSS منفكّ هاد السطر -->
+  <!-- <link rel="stylesheet" href="../css/style.css"> -->
 </head>
+
 <body>
-    <header>
-        <h2>Judicial Integrity</h2>
-        <p>Civic Education Portal</p>
-        <nav>
-      <a href="../01-home/index.html">Home</a>
-             <a href="../02-impact/impact.html">Impact of Corruption</a>
-             <a href="../03-solutions/solutions.html">Solutions &amp; Prevention</a>
-            <a href="../07-fair-trials/fair-trials.html">Fair Trials</a>
-            <a href="../04-types/types.html">Types of Corruption</a>
-             <a href="../05-bribery/bribery.html">Judicial Bribery</a>
-            <a href="../06-misuse/misuse.html">Misuse of Power</a>
-              <a href="../10-ethics/ethics.html">Judicial Ethics</a>
-            <a href="../11-transparency/transparency.html">Transparency</a>
-            <a href="../12-accountability/accountability.html">Accountability</a>
-             <a href="../08-resources/resources.html">Resources</a>
-            <a href="../09-quiz/quiz.html">Quiz</a>
-              <a href="../13-reporting/reporting.html">Reporting Corruption</a>
-            <a href="../14-citizens-role/citizens-role.html">Citizens' Role</a>
-            <a href="../15-whistleblower/whistleblower.html">Whistleblower Protection</a>
-        </nav>
-    </header>
-    <main>
-        <section>
-            <p>Professional Conduct</p>
-            <h1>Judicial Ethics</h1>
-            
-             <p>  Judicial ethics set the moral and professional standards that
-                guide judges and court personnel both inside the courtroom
-                and in public life.   </p>
 
-            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAnSv1vjoQUzBWGc1MmTrdZdQ0KUzHkgB6utRHmGp5uGX15o10UtJEkFBvDUtj0ou4N8FYAkY3mGlMZW72iscnZaGNr-UIPaZ0hybupNky_PTPVaQYdpRFoDSjEgV78cH7rMwxAns3uUCkvzN4PWSpZDs6AqvUprHVRokp1tAdJrUTIY7VE_JhdWZ0rUXST9AquwIg7mQWt-YD0qX4YDdHbjCIAqgSPjBAAs9JG7XEd86xARP4R"
-                 alt="Senior judge reviewing legal documents">
-        </section>
-        <section>
+  <!-- ===================== HEADER ===================== -->
+  <header>
 
-            <article>
-                <h2>Integrity</h2>
-                    <p> Conducting all duties with honesty and moral consistency
-                    so public confidence in the judiciary remains intact.  </p>
-                
-            </article>
+    <!-- شعار الموقع: رابط يرجّعك للصفحة الرئيسية -->
+    <a href="../01-home/index.html">
+      <strong>Judicial Integrity</strong><br>
+      <small>Civic Education Portal</small>
+    </a>
 
-            <article>
-                <h2>Impartiality</h2>
-                
-                    <p> Maintaining an open mind and treating every litigant,
-                    witness, and attorney with equal neutrality. </p>
-            </article>
+    <!-- قائمة التنقل الرئيسية -->
+    <nav aria-label="Primary Navigation">
+      <ul>
+        <li><a href="../01-home/index.html">Home</a></li>
 
-            <article>
-                <h2>Professional Responsibility</h2>
-                   <p> Preparing thoroughly for every hearing, issuing timely
-                    rulings, and upholding legal competence.  </p>
-            </article>
+        <!-- قائمة منسدلة: Foundations -->
+        <li>
+          <span>Foundations</span>
+          <ul>
+            <li><a href="../02-impact/impact.html">Impact of Corruption</a></li>
+            <li><a href="../03-solutions/solutions.html">Solutions &amp; Prevention</a></li>
+            <li><a href="../07-fair-trials/fair-trials.html">Fair Trials</a></li>
+          </ul>
+        </li>
 
-            <article>
-                <h2>Respect &amp; Dignity</h2>
-                   <p> Demonstrating patience, courtesy, and respect toward all
-                    citizens who enter the courtroom.</p>
-            </article>
+        <!-- قائمة منسدلة: Corruption -->
+        <li>
+          <span>Corruption</span>
+          <ul>
+            <li><a href="../04-types/types.html">Types of Corruption</a></li>
+            <li><a href="../05-bribery/bribery.html">Judicial Bribery</a></li>
+            <li><a href="../06-misuse/misuse.html">Misuse of Power</a></li>
+          </ul>
+        </li>
 
-            <article>
-                <h2>Avoiding Conflicts of Interest</h2>
-                    <p> Disclosing financial or personal ties and stepping aside
-                    whenever impartiality might reasonably be questioned. <p>
-            </article>
+        <!-- قائمة منسدلة: Pillars (هاي القائمة اللي الصفحة الحالية تابعة إلها) -->
+        <li>
+          <span>Pillars</span>
+          <ul>
+            <!-- aria-current="page" بيعلّم إنو هاي الصفحة الحالية -->
+            <li><a href="../10-ethics/ethics.html" aria-current="page">Judicial Ethics</a></li>
+            <li><a href="../11-transparency/transparency.html">Transparency</a></li>
+            <li><a href="../12-accountability/accountability.html">Accountability</a></li>
+          </ul>
+        </li>
 
-            <article>
-                <h2>Why Ethics Matter</h2>
-                
-                   <p> Ethical discipline ensures that judicial authority is
-                    exercised as a public trust rather than a personal privilege. <p>
-        
+        <!-- قائمة منسدلة: Action -->
+        <li>
+          <span>Action</span>
+          <ul>
+            <li><a href="../13-reporting/reporting.html">Reporting Corruption</a></li>
+            <li><a href="../14-citizens-role/citizens-role.html">Citizens&#39; Role</a></li>
+            <li><a href="../15-whistleblower/whistleblower.html">Whistleblower Protection</a></li>
+          </ul>
+        </li>
 
-                <a href="../11-transparency/transparency.html">
-                    Next: Transparency
-                </a>
-            </article>
+        <li><a href="../08-resources/resources.html">Resources</a></li>
+        <li><a href="../09-quiz/quiz.html">Quiz</a></li>
+      </ul>
+    </nav>
 
-        </section>
+  </header>
 
-    </main>
 
-    <footer>
-        <h2>Judicial Integrity</h2>
-           <p>  A 15-page University Web 1 Civic Education Project created by
-            Nadeen, Noor, Roaa, Nora, and Raneem.  </p>
+  <!-- ===================== MAIN ===================== -->
+  <main>
 
-        <h3>Foundations &amp; Corruption</h3>
-        <a href="../01-home/index.html">Home</a>
-        <a href="../02-impact/impact.html">Impact</a>
-        <a href="../03-solutions/solutions.html">Solutions</a>
-        <a href="../04-types/types.html">Types of Corruption</a>
-        <a href="../05-bribery/bribery.html">Bribery</a>
-        <a href="../06-misuse/misuse.html">Misuse of Power</a>
+    <!-- ---------- قسم التعريف (Hero) ---------- -->
+    <section>
+      <div>
+        <p>Professional Conduct</p>
+        <h1>Judicial Ethics</h1>
+        <p>
+          Judicial ethics set the moral and professional standards that guide judges and court personnel both inside
+          the courtroom and in public life.
+        </p>
+      </div>
 
-        <h3>Justice &amp; Pillars</h3>
-        <a href="../07-fair-trials/fair-trials.html">Fair Trials</a>
-        <a href="../10-ethics/ethics.html">Ethics</a>
-        <a href="../11-transparency/transparency.html">Transparency</a>
-        <a href="../12-accountability/accountability.html">Accountability</a>
-        <a href="../08-resources/resources.html">Resources</a>
+      <div>
+        <img
+          src="https://lh3.googleusercontent.com/aida/ALJJyrAnSv1vjoQUzBWGc1MmTrdZdQ0KUzHkgB6utRHmGp5uGX15o10UtJEkFBvDUtj0ou4N8FYAkY3mGlMZW72iscnZaGNr-UIPaZ0hybupNky_PTPVaQYdpRFoDSjEgV78cH7rMwxAns3uUCkvzN4PWSpZDs6AqvUprHVRokp1tAdJrUTIY7VE_JhdWZ0rUXST9AquwIg7mQWt-YD0qX4YDdHbjCIAqgSPjBAAs9JG7XEd86xARP4R"
+          alt="Senior judge in dark robes reviewing legal briefs in chambers">
+      </div>
+    </section>
 
-        <h3>Civic Action &amp; Quiz</h3>
-            <a href="../13-reporting/reporting.html">Reporting Corruption</a>
-          <a href="../14-citizens-role/citizens-role.html">Citizens' Role</a>
-           <a href="../15-whistleblower/whistleblower.html">Whistleblower Protection</a>
-             <a href="../09-quiz/quiz.html">Interactive Quiz</a>
+    <!-- ---------- قسم المبادئ (Cards) ---------- -->
+    <section aria-label="Core principles of judicial ethics">
 
-           <p>Judicial Integrity Educational Portal -
-            Student Team Project (Pages 1-15) </p>
-    </footer>
+      <article>
+        <h2>Integrity</h2>
+        <p>Conducting all duties with honesty and moral consistency so public confidence in the judiciary remains
+          intact.</p>
+      </article>
+
+      <article>
+        <h2>Impartiality</h2>
+        <p>Maintaining an open mind and treating every litigant, witness, and attorney with equal neutrality.</p>
+      </article>
+
+      <article>
+        <h2>Professional Responsibility</h2>
+        <p>Preparing thoroughly for every hearing, issuing timely rulings, and upholding legal competence.</p>
+      </article>
+
+      <article>
+        <h2>Respect &amp; Dignity</h2>
+        <p>Demonstrating patience, courtesy, and respect toward all citizens who enter the courtroom.</p>
+      </article>
+
+      <article>
+        <h2>Avoiding Conflicts of Interest</h2>
+        <p>Disclosing financial or personal ties and stepping aside whenever impartiality might reasonably be
+          questioned.</p>
+      </article>
+
+      <!-- البطاقة الأخيرة: خلاصة + رابط للصفحة التالية -->
+      <article>
+        <h2>Why Ethics Matter</h2>
+        <p>Ethical discipline ensures that judicial authority is exercised as a public trust rather than a personal
+          privilege.</p>
+        <a href="../11-transparency/transparency.html">Next: Transparency</a>
+      </article>
+
+    </section>
+
+  </main>
+
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer>
+
+    <!-- عن المشروع -->
+    <div>
+      <strong>Judicial Integrity</strong>
+      <p>A 15-page University Web 1 Civic Education Project created by Nadeen, Noor, Roaa, Nora, and Raneem.</p>
+    </div>
+
+    <!-- عمود الروابط 1 -->
+    <nav aria-label="Footer: Foundations and Corruption">
+      <h3>Foundations &amp; Corruption</h3>
+      <ul>
+        <li><a href="../01-home/index.html">Home</a></li>
+        <li><a href="../02-impact/impact.html">Impact</a></li>
+        <li><a href="../03-solutions/solutions.html">Solutions</a></li>
+        <li><a href="../04-types/types.html">Types of Corruption</a></li>
+        <li><a href="../05-bribery/bribery.html">Bribery</a></li>
+        <li><a href="../06-misuse/misuse.html">Misuse of Power</a></li>
+      </ul>
+    </nav>
+
+    <!-- عمود الروابط 2 -->
+    <nav aria-label="Footer: Justice and Pillars">
+      <h3>Justice &amp; Pillars</h3>
+      <ul>
+        <li><a href="../07-fair-trials/fair-trials.html">Fair Trials</a></li>
+        <li><a href="../10-ethics/ethics.html">Ethics</a></li>
+        <li><a href="../11-transparency/transparency.html">Transparency</a></li>
+        <li><a href="../12-accountability/accountability.html">Accountability</a></li>
+        <li><a href="../08-resources/resources.html">Resources</a></li>
+      </ul>
+    </nav>
+
+    <!-- عمود الروابط 3 -->
+    <nav aria-label="Footer: Civic Action and Quiz">
+      <h3>Civic Action &amp; Quiz</h3>
+      <ul>
+        <li><a href="../13-reporting/reporting.html">Reporting Corruption</a></li>
+        <li><a href="../14-citizens-role/citizens-role.html">Citizens&#39; Role</a></li>
+        <li><a href="../15-whistleblower/whistleblower.html">Whistleblower Protection</a></li>
+        <li><a href="../09-quiz/quiz.html">Interactive Quiz</a></li>
+      </ul>
+    </nav>
+
+    <!-- حقوق / سطر ختامي -->
+    <p>Judicial Integrity Educational Portal · Student Team Project (Pages 1–15)</p>
+
+  </footer>
+
 </body>
-</html>
 
+</html>
 
  
