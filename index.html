@@ -1,101 +1,94 @@
 <!DOCTYPE html>
 <html>
- <head>
-  <title>Judicial Integrity</title>
+<head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="style.css">
- </head>
- <body>
-  <header>
-   <div class="logo-text">
-    <h1>Judicial Integrity</h1>
-    <span>Civic Education Portal</span>
-   </div>
-   <nav>
-    <a href="index.html">Home</a>
-    <a href="impact.html">Impact</a>
-    <a href="solutions.html">Solutions</a>
-   </nav>
+  <title>Judicial Integrity</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+  <header class="bg-blue-900 text-white p-4 flex justify-between items-center">
+    <div class="logo-text">
+      <h1 class="text-2xl font-bold text-yellow-400">Judicial Integrity</h1>
+      <span class="text-xs text-gray-300">Civic Education Portal</span>
+    </div>
+    <nav class="flex gap-4">
+      <a href="index.html" class="text-yellow-400 font-bold">Home</a>
+      <a href="impact.html" class="hover:text-yellow-300">Impact</a>
+      <a href="solutions.html" class="hover:text-yellow-300">Solutions</a>
+    </nav>
   </header>
-  <section class="hero">
-    <img src="courthouse.jpg" alt="Courthouse">
-    <div class="hero-left">
-    <span class="badge">Rule of Law & Civic Education</span>
-    <h2>Justice Begins With Integrity</h2>
-    <p>
-     An independent, impartial, and honest judiciary is the cornerstone of every fair society. 
-     Explore how judicial integrity protects human rights, prevents corruption, and strengthens public trust in the courts.
-    </p>
-    <div class="hero-buttons">
-     <a href="#about" class="btn-gold">Explore Judicial Integrity</a>
-     <a href="impact.html" class="btn-white">Learn About Impact of Corruption</a>
+
+  <section class="hero bg-blue-800 text-white p-8 flex flex-col md:flex-row gap-6 items-center justify-between">
+    <img src="courthouse.jpg" alt="Courthouse" class="w-full md:w-1/2 rounded border">
+    <div class="hero-left space-y-3">
+      <span class="badge bg-yellow-500 text-black text-xs font-bold p-1 rounded inline-block">Rule of Law & Civic Education</span>
+      <h2 class="text-3xl font-bold">Justice Begins With Integrity</h2>
+      <p class="text-sm">
+        An independent, impartial, and honest judiciary is the cornerstone of every fair society. 
+        Explore how judicial integrity protects human rights, prevents corruption, and strengthens public trust in the courts.
+      </p>
+      <div class="hero-buttons flex gap-3 pt-2">
+        <a href="#about" class="btn-gold bg-yellow-500 text-black font-bold p-2 rounded text-sm inline-block">Explore Judicial Integrity</a>
+        <a href="impact.html" class="btn-white bg-white text-blue-900 font-bold p-2 rounded text-sm inline-block">Learn About Impact of Corruption</a>
+      </div>
     </div>
-   </div>
-   <div class="hero-card">
-    <div class="card-top">
-     <h3>15-Module Curriculum</h3>
-     <span class="teams-badge">5 Teams</span>
+    <div class="hero-card bg-blue-900 p-4 rounded border border-blue-700 space-y-3">
+      <div class="card-top flex justify-between items-center">
+        <h3 class="font-bold text-yellow-400">15-Module Curriculum</h3>
+        <span class="teams-badge bg-blue-600 text-xs p-1 rounded">5 Teams</span>
+      </div>
+      <p class="text-xs">Navigate our complete educational portal covering principles of justice and safeguards.</p>
+      <div class="card-numbers flex justify-between border-t border-b border-blue-700 py-2 text-center">
+        <div>
+          <strong class="block text-lg text-yellow-400">15</strong>
+          <span class="text-xs">Topic Pages</span>
+        </div>
+        <div>
+          <strong class="block text-lg text-yellow-400">100%</strong>
+          <span class="text-xs">Interactive Quiz</span>
+        </div>
+      </div>
+      <a href="solutions.html" class="card-link text-yellow-400 text-xs font-bold block text-right">Test Your Knowledge &rarr;</a>
     </div>
-    <p>
-     Navigate our complete educational portal covering the principles of fair justice, forms of judicial misconduct, and civic safeguards.
-    </p>
-    <div class="card-numbers">
-     <div>
-      <strong>15</strong>
-      <span>Topic Pages</span>
-     </div>
-     <div>
-      <strong>100%</strong>
-      <span>Interactive Quiz</span>
-     </div>
-    </div>
-    <a href="solutions.html" class="card-link">Test Your Knowledge →</a>
-   </div>
   </section>
-  <main id="about">
-   <section class="about-section">
-    <div class="about-text">
-     <span class="small-title">WHAT IT MEANS</span>
-     <h2>Understanding<br>Judicial Integrity</h2>
-     <p>
-      Judicial integrity means that judges, court staff, and legal institutions act with honesty, impartiality, and independence in every decision. It requires that verdicts be guided solely by law and verified facts—never by bribes, political pressure, or personal relationships.
-     </p>
-     <p>
-      When courts uphold integrity, citizens know that disputes will be settled fairly, contracts will be enforced, and constitutional rights will be defended equally for every person.
-     </p>
-    </div>
-    <img src="Judicial integrity.jpg" alt="Judicial integrity">
-   </section>
-<section class="principles">
- <h2>Three Principles That Uphold Justice</h2>
- <p class="principles-intro">
-        Judicial integrity is built on three important principles
-        that ensure fairness, trust, and justice for everyone.
- </p>
-  <div class="principles-container">
-<div class="principle-card">
-<h3>Independence</h3>
- <p> Judges must make decisions without political
-    pressure or outside influence.</p>
-</div>
-  <div class="principle-card">
-  <h3>Impartiality</h3>
- <p>
-  All people must receive equal and fair
-  treatment in court.
- </p>
-  </div>
- <div class="principle-card">
- <h3>Accountability</h3>
-  <p>
-   Judges and court institutions must be
-   responsible for their actions.
-  </p>
- </div>
-    </div>
-</section>
+
+  <main id="about" class="p-8 max-w-5xl mx-auto space-y-8">
+    <section class="about-section flex flex-col md:flex-row gap-6 items-center">
+      <div class="about-text space-y-2">
+        <span class="small-title text-xs font-bold text-yellow-600">WHAT IT MEANS</span>
+        <h2 class="text-2xl font-bold">Understanding Judicial Integrity</h2>
+        <p class="text-sm text-gray-600">
+          Judicial integrity means that judges, court staff, and legal institutions act with honesty, impartiality, and independence in every decision.
+        </p>
+        <p class="text-sm text-gray-600">
+          When courts uphold integrity, citizens know that disputes will be settled fairly and constitutional rights defended equally.
+        </p>
+      </div>
+      <img src="Judicial integrity.jpg" alt="Judicial integrity" class="w-full md:w-1/2 rounded shadow">
+    </section>
+
+    <section class="principles space-y-4 text-center">
+      <h2 class="text-2xl font-bold">Three Principles That Uphold Justice</h2>
+      <p class="principles-intro text-sm text-gray-600">Judicial integrity is built on three important principles that ensure fairness for everyone.</p>
+      <div class="principles-container flex flex-col md:flex-row gap-4 text-left">
+        <div class="principle-card bg-white p-4 border border-gray-300 rounded border-t-4 border-t-yellow-500 w-full">
+          <h3 class="font-bold text-lg mb-1">Independence</h3>
+          <p class="text-xs text-gray-600">Judges must make decisions without political pressure or outside influence.</p>
+        </div>
+        <div class="principle-card bg-white p-4 border border-gray-300 rounded border-t-4 border-t-yellow-500 w-full">
+          <h3 class="font-bold text-lg mb-1">Impartiality</h3>
+          <p class="text-xs text-gray-600">All people must receive equal and fair treatment in court.</p>
+        </div>
+        <div class="principle-card bg-white p-4 border border-gray-300 rounded border-t-4 border-t-yellow-500 w-full">
+          <h3 class="font-bold text-lg mb-1">Accountability</h3>
+          <p class="text-xs text-gray-600">Judges and court institutions must be responsible for their actions.</p>
+        </div>
+      </div>
+    </section>
   </main>
+
   <script src="script.js"></script>
- </body>
+</body>
 </html>
