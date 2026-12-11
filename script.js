@@ -1,21 +1,26 @@
 document.addEventListener("DOMContentLoaded", function () {
-    const buttons = document.querySelectorAll(".btn-gold, .card-link");
-    buttons.forEach(function (button) {
-        button.addEventListener("click", function () {
-      alert("Welcome to our Judicial Integrity Portal!");
-        });
+  const cards = document.querySelectorAll(".principle-card, .impact-card, .small-card");
+  const buttons = document.querySelectorAll(".btn-gold, .btn-white, .card-link");
+
+  cards.forEach(function (card) {
+    card.addEventListener("click", function () {
+      const heading = this.querySelector("h3");
+      const titleText = heading ? heading.textContent : "Judicial Integrity Topic";
+      alert("You are exploring: " + titleText);
     });
-    const cards = document.querySelectorAll(".impact-card, .principle-card, .small-card");
-    if (cards.length > 0) {
-        cards.forEach(function (card) {
-      card.addEventListener("click", function () {
-     const cardTitle = card.querySelector("h3");
-   if (cardTitle) {
-      alert("You clicked: " + cardTitle.textContent);
-                }
-            });
-        });
-    }
 
+    card.addEventListener("mouseenter", function () {
+      this.style.borderColor = "#eab308";
+    });
+
+    card.addEventListener("mouseleave", function () {
+      this.style.borderColor = "";
+    });
+  });
+
+  buttons.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      console.log("Button clicked: " + this.textContent.trim());
+    });
+  });
 });
-
