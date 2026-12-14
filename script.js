@@ -1,31 +1,23 @@
-
-var config = {
-  portalTitle: "Judicial Integrity Civic Portal",
-  version: "1.0.0",
-  totalModules: 15
+var portalInfo = {
+  title: "بوابة النزاهة القضائية",
+  moduleCount: 15
 };
 
-function initNavigation() {
-  var currentPath = window.location.pathname.split("/").pop() || "index.html";
-  var navLinks = document.querySelectorAll("nav a");
+function setupInteractiveTitle() {
+  var mainHeading = document.querySelector("h1");
 
-  navLinks.forEach(function (link) {
-    var href = link.getAttribute("href");
-    if (href !== null && href === currentPath) {
-      link.classList.add("text-yellow-400", "font-bold");
-    }
-  });
+  if (mainHeading !== null) {
+    mainHeading.style.cursor = "pointer";
+    
+    mainHeading.addEventListener("click", function () {
+      mainHeading.textContent = "مرحباً بك في " + portalInfo.title;
+      mainHeading.style.color = "#fbbf24";
+      alert("تم الضغط على العنوان وتغيير نصه ولونه بنجاح!");
+    });
+  }
 }
 
 document.addEventListener("DOMContentLoaded", function () {
-  console.log("[TypeScript] " + config.portalTitle + " initialized with " + config.totalModules + " modules.");
-  initNavigation();
-
-  var actionBtn = document.getElementById("actionBtn");
-  if (actionBtn !== null) {
-    actionBtn.addEventListener("click", function (event) {
-      event.preventDefault();
-      alert(" اهلاااا بكككك تم استلام تفاعلك بنجاح في بوابة النزاهة القضائية!");
-    });
-  }
+  console.log("تم تشغيل TypeScript لـ " + portalInfo.title);
+  setupInteractiveTitle();
 });
