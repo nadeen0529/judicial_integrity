@@ -1,4 +1,3 @@
-
 interface ProjectInfo {
   readonly title: string;
   moduleCount: number;
@@ -10,15 +9,14 @@ const portalInfo: ProjectInfo = {
 };
 
 function setupInteractiveTitle(): void {
-  const mainHeading = document.querySelector("h1") as HTMLElement | null;
+  const mainHeading = document.querySelector("h1, h2, header") as HTMLElement | null;
 
   if (mainHeading !== null) {
     mainHeading.style.cursor = "pointer";
     
     mainHeading.addEventListener("click", (): void => {
-      mainHeading.textContent = "مرحباً بك في " + portalInfo.title;
       mainHeading.style.color = "#fbbf24";
-      alert("تم الضغط على العنوان وتغيير نصه ولونه بنجاح!");
+      alert("تم الضغط على العنوان وتغيير لونه بنجاح بواسطة TypeScript!");
     });
   }
 }
