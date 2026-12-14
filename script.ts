@@ -35,6 +35,3 @@ document.addEventListener("DOMContentLoaded", (): void => {
     });
   }
 });
-
-
-ألصقيه في ملف **`script.ts`** على GitHub، وإذا احتجتِ كود الـ JavaScript الأول لملف `script.js` خبريني! 🚀
