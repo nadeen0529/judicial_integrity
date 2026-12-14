@@ -1,27 +1,32 @@
-interface ProjectInfo {
-  readonly title: string;
-  moduleCount: number;
-}
-
-const portalInfo: ProjectInfo = {
-  title: "بوابة النزاهة القضائية",
-  moduleCount: 15
-};
-
-function setupInteractiveTitle(): void {
-  const mainHeading = document.querySelector("h1, h2, header") as HTMLElement | null;
-
-  if (mainHeading !== null) {
-    mainHeading.style.cursor = "pointer";
-    
-    mainHeading.addEventListener("click", (): void => {
-      mainHeading.style.color = "#fbbf24";
-      alert("تم الضغط على العنوان وتغيير لونه بنجاح بواسطة TypeScript!");
-    });
-  }
+interface CardTopic {
+  title: string;
 }
 
 document.addEventListener("DOMContentLoaded", (): void => {
-  console.log("تم تشغيل TypeScript لـ " + portalInfo.title);
-  setupInteractiveTitle();
+  const cards: NodeListOf<HTMLElement> = document.querySelectorAll(".principle-card, .impact-card, .small-card");
+  const buttons: NodeListOf<HTMLElement> = document.querySelectorAll(".btn-gold, .btn-white, .card-link");
+
+  cards.forEach((card: HTMLElement): void => {
+    card.addEventListener("click", function (this: HTMLElement): void {
+      const heading: HTMLElement | null = this.querySelector("h3");
+      const topic: CardTopic = {
+        title: heading && heading.textContent ? heading.textContent.trim() : "Judicial Integrity Topic"
+      };
+      alert("You are exploring: " + topic.title);
+    });
+
+    card.addEventListener("mouseenter", function (this: HTMLElement): void {
+      this.style.borderColor = "#eab308";
+    });
+
+    card.addEventListener("mouseleave", function (this: HTMLElement): void {
+      this.style.borderColor = "";
+    });
+  });
+
+  buttons.forEach((btn: HTMLElement): void => {
+    btn.addEventListener("click", function (this: HTMLElement): void {
+      console.log("Button clicked: " + (this.textContent ? this.textContent.trim() : ""));
+    });
+  });
 });
