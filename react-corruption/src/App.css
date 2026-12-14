@@ -1,0 +1,530 @@
+.navbar {
+  background-color: #193456;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 25px;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  font-size: 14px;
+}
+
+.nav-links span {
+  cursor: pointer;
+}
+
+.nav-links span:hover {
+  color: #c5a34f;
+}
+
+.quiz-btn {
+  background-color: #c5a34f;
+  color: #193456;
+  padding: 8px 15px;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+}
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  padding: 50px 30px;
+  background-color: #f8f7f3;
+  border-bottom: 1px solid #ddd;
+}
+
+.hero-text {
+  flex: 1;
+}
+
+.hero-label {
+  display: inline-block;
+  background-color: #fff0d5;
+  color: #795b25;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.hero h1 {
+  font-family: Georgia, serif;
+  font-size: 48px;
+  color: #193456;
+  line-height: 1.1;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 16px;
+  color: #555;
+  line-height: 1.8;
+}
+
+.hero-image {
+  width: 42%;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.corruption-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  padding: 40px 30px;
+}
+
+.corruption-card {
+  background-color: white;
+  border: 1px solid #d5d5d5;
+  border-radius: 12px;
+  padding: 24px;
+}
+
+.corruption-card span {
+  font-size: 22px;
+}
+
+.corruption-card h2 {
+  font-family: Georgia, serif;
+  font-size: 23px;
+  color: #193456;
+  margin: 12px 0;
+}
+
+.corruption-card p {
+  font-size: 14px;
+  color: #555;
+  line-height: 1.7;
+}
+
+.report-card {
+  background-color: #193456;
+}
+
+.report-card h2 {
+  color: white;
+}
+
+.report-card p {
+  color: #e1e8f0;
+}
+
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+  }
+
+  .hero-image {
+    width: 100%;
+  }
+
+  .hero h1 {
+    font-size: 36px;
+  }
+
+  .corruption-grid {
+    grid-template-columns: 1fr;
+  }
+}
+footer {
+  background-color: #193456;
+  color: white;
+  padding: 40px 25px 0;
+}
+
+.footer-content {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+
+.footer h3,
+.footer h4 {
+  color: white;
+  margin-bottom: 15px;
+  font-family: Georgia, serif;
+}
+
+.footer p {
+  font-size: 13px;
+  line-height: 1.7;
+  color: #d4dce8;
+  margin: 5px 0;
+}
+
+.footer-bottom {
+  border-top: 1px solid #49617c;
+  text-align: center;
+  padding: 18px;
+  margin-top: 30px;
+  font-size: 12px;
+}
+
+@media (max-width: 768px) {
+  .footer-content {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+.bribery-page {
+  background-color: #f8f7f4;
+  color: #193456;
+}
+
+.bribery-hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  padding: 50px 25px;
+  border-bottom: 1px solid #ddd;
+}
+
+.bribery-text {
+  flex: 1;
+}
+
+.bribery-label {
+  background-color: #fbd8d8;
+  color: #852323;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.bribery-text h1 {
+  font-family: Georgia, serif;
+  font-size: 52px;
+  line-height: 1.1;
+  margin: 20px 0;
+}
+
+.bribery-text p {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #555;
+}
+
+.bribery-image {
+  width: 48%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.bribery-section {
+  padding: 40px 25px;
+  border-bottom: 1px solid #ddd;
+}
+
+.bribery-section h2 {
+  font-family: Georgia, serif;
+  font-size: 30px;
+  margin-bottom: 25px;
+}
+
+.bribery-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.bribery-card {
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 22px;
+}
+
+.bribery-card h3 {
+  font-family: Georgia, serif;
+  font-size: 22px;
+  margin-bottom: 12px;
+}
+
+.bribery-card p {
+  color: #555;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.bribery-info {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  padding: 40px 25px;
+}
+
+.harm-box {
+  background-color: #fbd8d8;
+  color: #702323;
+  padding: 25px;
+  border-radius: 12px;
+}
+
+.prevention-box {
+  background-color: #d5f3e2;
+  color: #185b3b;
+  padding: 25px;
+  border-radius: 12px;
+}
+
+.bribery-info h3 {
+  font-family: Georgia, serif;
+  font-size: 22px;
+  margin-bottom: 12px;
+}
+
+.bribery-info p {
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+@media (max-width: 768px) {
+  .bribery-hero {
+    flex-direction: column;
+  }
+
+  .bribery-image {
+    width: 100%;
+  }
+
+  .bribery-text h1 {
+    font-size: 38px;
+  }
+
+  .bribery-grid,
+  .bribery-info {
+    grid-template-columns: 1fr;
+  }
+}
+.misuse-page {
+  background-color: #f8f7f2;
+  color: #193456;
+}
+
+.misuse-hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  padding: 50px 40px;
+  border-bottom: 1px solid #ddd;
+}
+
+.misuse-text {
+  flex: 1;
+}
+
+.misuse-label {
+  display: inline-block;
+  background-color: #f3d9d9;
+  color: #8b3333;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.misuse-text h1 {
+  font-family: Georgia, serif;
+  font-size: 48px;
+  line-height: 1.1;
+  margin: 20px 0;
+}
+
+.misuse-text p {
+  color: #444;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.misuse-image {
+  width: 45%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.misuse-content {
+  padding: 40px;
+  border-bottom: 1px solid #ddd;
+}
+
+.misuse-content h2 {
+  font-family: Georgia, serif;
+  font-size: 30px;
+  margin-bottom: 25px;
+}
+
+.misuse-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.misuse-card {
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 25px;
+}
+
+.misuse-card h3 {
+  font-family: Georgia, serif;
+  font-size: 23px;
+  margin-bottom: 12px;
+}
+
+.misuse-card p {
+  color: #444;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.misuse-bottom {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  padding: 40px;
+}
+
+.misuse-harm {
+  background-color: #f5dada;
+  color: #7d2929;
+  padding: 25px;
+  border-radius: 10px;
+}
+
+.misuse-prevention {
+  background-color: #d9eddf;
+  color: #245b3b;
+  padding: 25px;
+  border-radius: 10px;
+}
+
+.misuse-bottom h3 {
+  font-family: Georgia, serif;
+  font-size: 23px;
+  margin-bottom: 12px;
+}
+
+.misuse-bottom p {
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+@media (max-width: 768px) {
+  .misuse-hero {
+    flex-direction: column;
+    padding: 25px;
+  }
+
+  .misuse-image {
+    width: 100%;
+  }
+
+  .misuse-text h1 {
+    font-size: 36px;
+  }
+
+  .misuse-grid,
+  .misuse-bottom {
+    grid-template-columns: 1fr;
+  }
+
+  .misuse-content,
+  .misuse-bottom {
+    padding: 25px;
+  }
+}
+.nav-links a {
+  color: white;
+  text-decoration: none;
+}
+
+.dropdown {
+  position: relative;
+}
+
+.dropdown-toggle {
+  background: transparent;
+  border: none;
+  color: white;
+  font: inherit;
+  cursor: pointer;
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 210px;
+  background-color: #193456;
+  border-radius: 6px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+}
+
+.dropdown-menu a {
+  display: block;
+  padding: 14px 18px;
+  color: white;
+  text-decoration: none;
+}
+
+.dropdown-menu a:hover {
+  background-color: #29496b;
+  color: #c5a34f;
+}
+
+.logo small {
+  display: block;
+  font-size: 11px;
+}
+.footer a {
+  color: inherit;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer a:hover {
+  color: #c5a34f;
+}
+.clickable-card {
+  text-decoration: none;
+  color: inherit;
+  cursor: pointer;
+  display: block;
+  transition: all 0.3s ease;
+}
+
+.clickable-card:hover {
+  transform: translateY(-5px);
+  border-color: #c5a34f;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.clickable-card:focus-visible {
+  outline: 2px solid #c5a34f;
+  outline-offset: 3px;
+}
