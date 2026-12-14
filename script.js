@@ -1,4 +1,3 @@
-
 var portalInfo = {
   title: "بوابة النزاهة القضائية",
   moduleCount: 15
