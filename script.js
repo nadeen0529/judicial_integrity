@@ -29,6 +29,3 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   }
 });
-```
-
-أنشئي ملفاً باسم **`script.js`** على GitHub وألصقي الكود فيه، وبذلك يكتمل ربط الـ TypeScript والـ JavaScript في موقعكِ بنجاح! 🚀
