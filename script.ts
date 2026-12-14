@@ -1,37 +1,29 @@
 
-interface PortalConfig {
-  readonly portalTitle: string;
-  version: string;
-  totalModules: number;
+interface ProjectInfo {
+  readonly title: string;
+  moduleCount: number;
 }
 
-const config: PortalConfig = {
-  portalTitle: "Judicial Integrity Civic Portal",
-  version: "1.0.0",
-  totalModules: 15
+const portalInfo: ProjectInfo = {
+  title: "بوابة النزاهة القضائية",
+  moduleCount: 15
 };
 
-function initNavigation(): void {
-  const currentPath: string = window.location.pathname.split("/").pop() || "index.html";
-  const navLinks: NodeListOf<HTMLAnchorElement> = document.querySelectorAll("nav a");
+function setupInteractiveTitle(): void {
+  const mainHeading = document.querySelector("h1") as HTMLElement | null;
 
-  navLinks.forEach((link: HTMLAnchorElement): void => {
-    const href: string | null = link.getAttribute("href");
-    if (href !== null && href === currentPath) {
-      link.classList.add("text-yellow-400", "font-bold");
-    }
-  });
+  if (mainHeading !== null) {
+    mainHeading.style.cursor = "pointer";
+    
+    mainHeading.addEventListener("click", (): void => {
+      mainHeading.textContent = "مرحباً بك في " + portalInfo.title;
+      mainHeading.style.color = "#fbbf24";
+      alert("تم الضغط على العنوان وتغيير نصه ولونه بنجاح!");
+    });
+  }
 }
 
 document.addEventListener("DOMContentLoaded", (): void => {
-  console.log(`[TypeScript] ${config.portalTitle} initialized with ${config.totalModules} modules.`);
-  initNavigation();
-
-  const actionBtn: HTMLElement | null = document.getElementById("actionBtn");
-  if (actionBtn !== null) {
-    actionBtn.addEventListener("click", (event: MouseEvent): void => {
-      event.preventDefault();
-      alert(" اهلا بككك تم استلام تفاعلك بنجاح في بوابة النزاهة القضائية!");
-    });
-  }
+  console.log("تم تشغيل TypeScript لـ " + portalInfo.title);
+  setupInteractiveTitle();
 });
