@@ -1,22 +1,27 @@
-var portalInfo = {
-  title: "بوابة النزاهة القضائية",
-  moduleCount: 15
-};
-
-function setupInteractiveTitle() {
-  var mainHeading = document.querySelector("h1, h2, header");
-
-  if (mainHeading !== null) {
-    mainHeading.style.cursor = "pointer";
-    
-    mainHeading.addEventListener("click", function () {
-      mainHeading.style.color = "#fbbf24";
-      alert("تم الضغط على العنوان وتغيير لونه بنجاح بواسطة TypeScript!");
-    });
-  }
-}
 
 document.addEventListener("DOMContentLoaded", function () {
-  console.log("تم تشغيل TypeScript لـ " + portalInfo.title);
-  setupInteractiveTitle();
+  var cards = document.querySelectorAll(".principle-card, .impact-card, .small-card");
+  var buttons = document.querySelectorAll(".btn-gold, .btn-white, .card-link");
+
+  cards.forEach(function (card) {
+    card.addEventListener("click", function () {
+      var heading = this.querySelector("h3");
+      var titleText = heading && heading.textContent ? heading.textContent.trim() : "Judicial Integrity Topic";
+      alert("You are exploring: " + titleText);
+    });
+
+    card.addEventListener("mouseenter", function () {
+      this.style.borderColor = "#eab308";
+    });
+
+    card.addEventListener("mouseleave", function () {
+      this.style.borderColor = "";
+    });
+  });
+
+  buttons.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      console.log("Button clicked: " + (this.textContent ? this.textContent.trim() : ""));
+    });
+  });
 });
